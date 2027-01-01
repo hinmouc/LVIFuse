@@ -2,7 +2,7 @@
 
 ### 🚀 Train
 
-Modify the variable 'dataset' on  ``train.py``, and run
+Modify the variable 'paths' in  ``train.py``, and run
 
 ```
 python train.py
