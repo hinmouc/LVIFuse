@@ -12,7 +12,7 @@ python train.py
 
 **1. Pretrained models**
 
-Pretrained models are available in [checkpoint]().
+Pretrained models are available in [checkpoint](https://drive.google.com/drive/folders/1V2wis_ezWocpjeietgwp-W_7IO5r4DSq?usp=sharing).
 
 **2. Test cases**
 
@@ -23,3 +23,4 @@ python test.py
 ```
 
 will fuse these cases, and the fusion results will be saved in the ``./test_result`` folder.
+
